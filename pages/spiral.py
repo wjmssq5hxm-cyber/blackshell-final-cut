@@ -70,7 +70,7 @@ def golden_construction(view: float = 600, margin: float = 78, depth: int = 8) -
     """Fibonacci tiling that matches the Black Shell logo geometry.
 
     Largest square on the left (θ), remaining golden rectangle on the right
-    (φ = √5/2), nested squares winding clockwise into a plus at the core.
+    (φ = (1 + √5)/2), nested squares winding clockwise into a plus at the core.
     """
     # Golden rectangle fitted inside the viewBox.
     width = view - 2 * margin
